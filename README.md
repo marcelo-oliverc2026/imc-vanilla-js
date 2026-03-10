@@ -9,3 +9,6 @@ o projeto inclui ocss e manipulação de campos vi js
 -HTML5
 -CSS3
 -javScript (Vanilla JS)
+
+## Licença
+Este projeto está licenciado sobre a **Licença MIT**
