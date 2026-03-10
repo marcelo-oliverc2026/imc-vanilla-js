@@ -1,7 +1,6 @@
 #calculadora IMC
-
-projeto desenvolvido com **HTML, css e javaScripit**com o objetivo de eleborar uma calculadora que calcula o IMC
-o projeto inclui ocss e manipulação de campos vi js
+projeto desenvolvido com **HTML, css e javaScripit**com o objetivo de eleborar uma calculadora que calcula o IMCo projeto inclui ocss e manipulação de campos vi js
+> 2026 - 1° semestre
 
 > Curso Análise e Desenvolvimento de Sistemas - Fatec Itu
 
